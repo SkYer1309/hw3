@@ -128,5 +128,6 @@ public class Main {
         System.out.printf("Годовой доход Маши  увеличился на %.2f  \n", percentMasha * 12);
         System.out.printf("Годовой доход Дениса увеличился на %.2f \n", percentDenis * 12);
         System.out.printf("Годовой доход Кристины увеличился на %.2f \n", percentKristina * 12);
+
     }
 }
