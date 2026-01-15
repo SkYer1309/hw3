@@ -57,14 +57,13 @@ public class Main {
             System.out.println();
         }
         {
-            double painWhite = 2.0; // Берём тип с плвающей запятой на случай если колличество банок
-            // получится не целое
-            double painBrown = 4.0;
+            byte painWhite = 2;
+            byte painBrown = 4;
             byte paintEverything = 120;
 
             byte totalClasses = (byte) (paintEverything / (painWhite + painBrown));
-            float painWhiteTotal = (float) (totalClasses / painWhite);
-            float painBrownTotal = (float) (totalClasses / painBrown);
+            byte painWhiteTotal = (byte) (totalClasses / painWhite);
+            byte painBrownTotal = (byte) (totalClasses / painBrown);
 
             System.out.println("Задача 5:");
             System.out.println("В школе, где  " + totalClasses + " классов, нужно " + painWhiteTotal +
@@ -136,6 +135,7 @@ public class Main {
             System.out.println("Годовой доход Маши  увеличился на " + percentMasha * 12);
             System.out.println("Годовой доход Дениса увеличился на " + percentDenis * 12);
             System.out.println("Годовой доход Кристины увеличился на " + percentKristina * 12);
+            System.out.println();
         }
     }
 }
