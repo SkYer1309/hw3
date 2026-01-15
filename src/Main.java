@@ -46,6 +46,7 @@ public class Main {
         int time24Hours = time20Minutes * 3 * 24;
         int time3Day = time24Hours * 3;
         int timeOneMonth = time3Day * 10;
+
         System.out.println("Задача 4:");
         System.out.println("За 20 минут машина произвела " + time20Minutes + " штук бутылок");
         System.out.println("За 24 часа машина произвела " + time24Hours + " штук бутылок");
